@@ -147,3 +147,20 @@ if __name__ == "__main__":
     ctrl = BidirectionalOnOffController(min_c=24.0, max_c=26.0)
 
     run_simulation(sensor, cooler, heater, ctrl, steps=40)
+```
+
+## Como executar
+
+```bash
+python3 main.py
+```
+
+## Exemplo de saída (esperada)
+```text
+t= 0s | T=27.10 °C | Cooler=ON  | Heater=OFF
+t= 1s | T=26.80 °C | Cooler=ON  | Heater=OFF
+t= 5s | T=25.90 °C | Cooler=OFF | Heater=OFF
+t=11s | T=24.00 °C | Cooler=OFF | Heater=ON
+t=19s | T=26.10 °C | Cooler=ON  | Heater=OFF
+
+```
